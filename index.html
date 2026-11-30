@@ -135,6 +135,14 @@
             background: #1e2d3d;
             border-color: #a5d6a7;
         }
+        .buy-btn--disabled {
+    background-color: #3a3d42;
+    border-color: #3a3d42;
+    color: #9aa0a6;
+    cursor: default;
+    pointer-events: none;
+    opacity: 0.75;
+}
     </style>
 </head>
 <body>
@@ -271,18 +279,18 @@
         </div>
 
      <!-- 10 -->
-        <div class="wishlist-item">
-            <div class="rank">10</div>
-            <div class="item-details">
-                <div class="item-title">Kubo and the Two Strings</div>
-                <div class="item-edition">Limited Edition Steelbook</div>
-                <div class="item-desc">The movie's collectible metal steelbook edition</div>
-                <div class="item-meta">
-                    <span class="price gruv-price">$--.--</span>
-                    <a href="https://gruv.com/products/kubo-and-the-two-strings-limited-edition-steelbook-4k-uhd-uhd-_1000823980" target="_blank" class="buy-btn gruv-btn">Sold out</a>
-                </div>
-            </div>
+<div class="wishlist-item">
+    <div class="rank">10</div>
+    <div class="item-details">
+        <div class="item-title">Kubo and the Two Strings</div>
+        <div class="item-edition">Limited Edition Steelbook</div>
+        <div class="item-desc">The movie's collectible metal steelbook edition</div>
+        <div class="item-meta">
+            <span class="price gruv-price">$--.--</span>
+            <span class="buy-btn gruv-btn buy-btn--disabled" aria-disabled="true">Sold out</span>
         </div>
+    </div>
+</div>
 
     </div>
 
