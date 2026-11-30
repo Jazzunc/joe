@@ -135,14 +135,15 @@
             background: #1e2d3d;
             border-color: #a5d6a7;
         }
-        .buy-btn--disabled {
-    background-color: #3a3d42;
-    border-color: #3a3d42;
-    color: #9aa0a6;
-    cursor: default;
-    pointer-events: none;
-    opacity: 0.75;
-}
+        .buy-btn.buy-btn--disabled,
+        .buy-btn.gruv-btn.buy-btn--disabled:hover {
+            background: #3a3d42;
+            border-color: #3a3d42;
+            color: #9aa0a6;
+            cursor: default;
+            pointer-events: none;
+            opacity: 0.75;
+        }
     </style>
 </head>
 <body>
@@ -230,9 +231,9 @@
                 <div class="item-edition">Collector's Edition</div>
                 <div class="item-desc">The new single cut edition combining two films into one with added missing scenes</div>
                 <div class="item-meta">
-    <span class="price amazon-price">$32.99 <small style="font-size: 0.75rem; color: #81c784; font-weight: normal;"></small></span>
-    <a href="https://www.amazon.com/dp/B0GY9W9TH6/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
-</div>
+                    <span class="price amazon-price">$32.99 <small style="font-size: 0.75rem; color: #81c784; font-weight: normal;"></small></span>
+                    <a href="https://www.amazon.com/dp/B0GY9W9TH6/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
+                </div>
             </div>
         </div>
 
@@ -278,19 +279,19 @@
             </div>
         </div>
 
-     <!-- 10 -->
-<div class="wishlist-item">
-    <div class="rank">10</div>
-    <div class="item-details">
-        <div class="item-title">Kubo and the Two Strings</div>
-        <div class="item-edition">Limited Edition Steelbook</div>
-        <div class="item-desc">The movie's collectible metal steelbook edition</div>
-        <div class="item-meta">
-            <span class="price gruv-price">$--.--</span>
-            <span class="buy-btn gruv-btn buy-btn--disabled" aria-disabled="true">Sold out</span>
+        <!-- 10 -->
+        <div class="wishlist-item">
+            <div class="rank">10</div>
+            <div class="item-details">
+                <div class="item-title">Kubo and the Two Strings</div>
+                <div class="item-edition">Limited Edition Steelbook</div>
+                <div class="item-desc">The movie's collectible metal steelbook edition</div>
+                <div class="item-meta">
+                    <span class="price gruv-price">$--.--</span>
+                    <span class="buy-btn gruv-btn buy-btn--disabled" aria-disabled="true">Sold out</span>
+                </div>
+            </div>
         </div>
-    </div>
-</div>
 
     </div>
 
