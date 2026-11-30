@@ -78,6 +78,25 @@
         }
         .price { font-weight: bold; }
         .price.price--disabled { color: #888; }
+        .price.multi-price { color: #2dd4bf; }
+
+        .buy-stack {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+        .buy-stack .buy-btn {
+            width: 100%;
+            justify-content: center;
+        }
+        .buy-or {
+            font-size: 0.72rem;
+            color: #888;
+            line-height: 1;
+            text-transform: lowercase;
+        }
+
         .buy-btn {
             padding: 7px 14px;
             border-radius: 6px;
@@ -230,8 +249,12 @@
                 <div class="item-edition">3 Film Collection</div>
                 <div class="item-desc">A box set with all three Ocean's films and extra features</div>
                 <div class="item-meta">
-                    <span class="price amazon-price">$29.99</span>
-                    <a href="https://www.amazon.com/dp/B0CXBPRR7B/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
+                    <span class="price multi-price">$29.99</span>
+                    <div class="buy-stack">
+                        <a href="https://www.amazon.com/dp/B0CXBPRR7B/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
+                        <span class="buy-or">or</span>
+                        <a href="https://www.bestbuy.com/product/oceans-trilogy-4k-ultra-hd-uhd-standard-4k-ultra-hd-blu-ray/J3KZRPLY6G" target="_blank" class="buy-btn bestbuy-btn">Buy at Best Buy</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -241,10 +264,10 @@
             <div class="rank">6</div>
             <div class="item-details">
                 <div class="item-title">Kill Bill: The Whole Bloody Affair</div>
-                <div class="item-edition">Collector's Edition</div>
+                <div class="item-edition">2026 New Release</div>
                 <div class="item-desc">The new single cut edition combining two films into one with added missing scenes</div>
                 <div class="item-meta">
-                    <span class="price amazon-price">$32.99 <small style="font-size: 0.75rem; color: #81c784; font-weight: normal;"></small></span>
+                    <span class="price amazon-price">$32.99</span>
                     <a href="https://www.amazon.com/dp/B0GY9W9TH6/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
                 </div>
             </div>
@@ -286,8 +309,12 @@
                 <div class="item-edition">2026 New Release</div>
                 <div class="item-desc">Another brand new physical movie release</div>
                 <div class="item-meta">
-                    <span class="price bestbuy-price">$12.99</span>
-                    <a href="https://www.bestbuy.com/product/the-end-of-oak-street-4k-blu-ray-standard-4k-ultra-hd-blu-ray/J3KZRPY92Z" target="_blank" class="buy-btn bestbuy-btn">Buy at Best Buy</a>
+                    <span class="price multi-price">$12.99</span>
+                    <div class="buy-stack">
+                        <a href="https://www.amazon.com/dp/B0HC4MWJLF/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
+                        <span class="buy-or">or</span>
+                        <a href="https://www.bestbuy.com/product/the-end-of-oak-street-4k-blu-ray-standard-4k-ultra-hd-blu-ray/J3KZRPY92Z" target="_blank" class="buy-btn bestbuy-btn">Buy at Best Buy</a>
+                    </div>
                 </div>
             </div>
         </div>
