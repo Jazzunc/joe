@@ -109,6 +109,7 @@
         }
 
         .price.amazon-price { color: #d99b00; }
+        .price.amazon-price.price--disabled { color: #888; }
         .buy-btn.amazon-btn {
             background: #18222d;
             color: #ffffff;
@@ -168,6 +169,7 @@
             border-color: #a5d6a7;
         }
         .buy-btn.buy-btn--disabled,
+        .buy-btn.amazon-btn.buy-btn--disabled:hover,
         .buy-btn.gruv-btn.buy-btn--disabled:hover {
             background: #3a3d42;
             border-color: #3a3d42;
@@ -249,12 +251,8 @@
                 <div class="item-edition">3 Film Collection</div>
                 <div class="item-desc">A box set with all three Ocean's films and extra features</div>
                 <div class="item-meta">
-                    <span class="price multi-price">$29.99</span>
-                    <div class="buy-stack">
-                        <a href="https://www.amazon.com/dp/B0CXBPRR7B/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
-                        <span class="buy-or">or</span>
-                        <a href="https://www.bestbuy.com/product/oceans-trilogy-4k-ultra-hd-uhd-standard-4k-ultra-hd-blu-ray/J3KZRPLY6G" target="_blank" class="buy-btn bestbuy-btn">Buy on Best Buy</a>
-                    </div>
+                    <span class="price amazon-price">$30.95</span>
+                    <a href="https://www.amazon.com/dp/B0CXBPRR7B/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
                 </div>
             </div>
         </div>
@@ -281,8 +279,8 @@
                 <div class="item-edition">Limited Edition Steelbook</div>
                 <div class="item-desc">The limited collector's metal steelbook case for the movie</div>
                 <div class="item-meta">
-                    <span class="price amazon-price">$25.48</span>
-                    <a href="https://www.amazon.com/dp/B0FQQ3B4G7/" target="_blank" class="buy-btn amazon-btn">Buy on Amazon</a>
+                    <span class="price amazon-price price--disabled">$--.--</span>
+                    <span class="buy-btn amazon-btn buy-btn--disabled" aria-disabled="true">Sold out</span>
                 </div>
             </div>
         </div>
